@@ -1,4 +1,4 @@
-# Fitness Omar Modified
+# Fitness Moustafa Modified
 
 A modern fitness web app built with Next.js that helps users generate personalized AI-powered workout and diet plans.
 
